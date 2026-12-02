@@ -1,13 +1,17 @@
-# VYBR — Drop 01 (Spring 2026)
+# VYBR — Drop 01 concept archive
 
-Public build of VYBR.
+Public product and brand concept for the planned Spring 2026 VYBR drop.
+
+**Status (December 2026):** this repository documents the concept and target
+specifications. It is not a storefront, and it does not claim that the drop
+launched or that any product is currently available.
 
 **Live site:** https://ahelferthaus.github.io/vybr-drop01/
 
 ## Repo map
 - `brand/` — voice, typography, palette
 - `drop01/` — SKU specs, colorways, numbering
-- `log/` — build log (decisions + learnings)
+- `brand/drop01/log/` — build log (decisions + learnings)
 - `docs/` — GitHub Pages site
   
 This repository documents:

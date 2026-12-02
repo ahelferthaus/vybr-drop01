@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>VYBR — Drop 01 (Spring 2026)</title>
-  <meta name="description" content="VYBR — Drop 01 (Spring 2026). Built in public." />
+  <meta name="description" content="VYBR Drop 01 — a public product and brand concept archive." />
 
   <style>
     :root{
@@ -34,6 +34,9 @@
                   var(--bg);
       line-height:1.45;
     }
+    a:focus-visible{outline:3px solid var(--ocean);outline-offset:3px}
+    .skip-link{position:absolute;left:-9999px;top:8px;background:var(--navy);color:var(--cream);padding:10px 14px;border-radius:8px;z-index:10}
+    .skip-link:focus{left:8px}
 
     .wrap{max-width:1060px;margin:0 auto;padding:28px 18px 60px}
     header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:34px}
@@ -157,11 +160,12 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <div class="wrap">
     <header>
       <div>
         <div class="mark">VYBR</div>
-        <div class="sub">Drop 01 — Spring 2026. Built in public. Editorial. Slightly rugged. Self-aware.</div>
+        <div class="sub">A public archive of the planned Spring 2026 concept. Editorial. Slightly rugged. Self-aware.</div>
       </div>
       <nav>
         <a href="#drop">Drop 01</a>
@@ -171,6 +175,7 @@
       </nav>
     </header>
 
+    <main id="main">
     <section class="hero">
       <div class="card">
         <span class="kicker">DROP 01 — SPRING 2026</span>
@@ -179,6 +184,10 @@
 <p style="font-size:18px;max-width:600px;margin-top:14px;">
 Drop 01 — Spring 2026.
 Small run. Numbered. Built in public.
+</p>
+
+<p style="font-size:13px;color:var(--navy);margin-top:10px;max-width:620px;font-weight:700;">
+Concept archive — no current availability or launch claim.
 </p>
 
 <p style="font-size:13px;color:var(--muted);margin-top:10px;max-width:620px;">
@@ -284,12 +293,13 @@ Built nights/weekends. Slightly absurd. Surprisingly disciplined.
         I’m documenting decisions + mistakes + learnings as I build this in public.
       </p>
       <ul class="list">
-        <li><a href="https://github.com/ahelferthaus/vybr-drop01/tree/main/log" target="_blank" rel="noreferrer">Read the log folder ↗</a></li>
+        <li><a href="https://github.com/ahelferthaus/vybr-drop01/tree/main/brand/drop01/log" target="_blank" rel="noreferrer">Read the log folder ↗</a></li>
       </ul>
     </section>
+    </main>
 
     <footer>
-      <div>© VYBR™ — Drop 01 (Spring 2026)</div>
+      <div>VYBR™ — Drop 01 concept archive (updated December 2026)</div>
       <div>Built in public • <a href="https://github.com/ahelferthaus/vybr-drop01" target="_blank" rel="noreferrer">GitHub</a></div>
     </footer>
   </div>
